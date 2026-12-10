@@ -3,7 +3,7 @@ source "https://rubygems.org"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.1.4"
 # PostgreSQL driver used in production (development/test use SQLite)
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.7"
 # AWS S3 SDK for Supabase Storage (S3-compatible). Loaded on demand.
 gem "aws-sdk-s3", require: false
 # Use the Puma web server [https://github.com/puma/puma]
